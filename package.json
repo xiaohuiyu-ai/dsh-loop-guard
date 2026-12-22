@@ -1,0 +1,35 @@
+{
+  "name": "dsh-loop-guard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A host-only DSH plugin that stops low-information model output loops. Watches llm/stream and terminates repetitive generations.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaohuiyu-ai/dsh-loop-guard.git"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "guard.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

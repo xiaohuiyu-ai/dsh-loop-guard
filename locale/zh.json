@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "防循环收敛闸",
+    "description": "Host-only 插件：在模型输出流中检测重复空转；命中后中止本次生成并留下“已收敛”提示。依赖 DSH 0.3.0-rc.4 的 llm/stream 事件。",
+    "detail": "README.md"
+  }
+}

@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-loop-guard
+      name: 'dsh-loop-guard'
+      config:
+        enabled: true
+        windowChars: 6000
+        minChars: 2200
+        checkEveryChars: 512
+        compressionThreshold: 0.12
+        lowRatioChecks: 2
+        maxOutputChars: 120000

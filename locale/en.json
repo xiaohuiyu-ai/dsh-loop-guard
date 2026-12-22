@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Loop guard",
+    "description": "Host-only plugin: watches model output streams for repetitive low-information loops, stops the current generation, and leaves a short convergence notice. Relies on DSH 0.3.0-rc.4 llm/stream event.",
+    "detail": "README.md"
+  }
+}
