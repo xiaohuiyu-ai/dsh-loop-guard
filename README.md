@@ -4,6 +4,12 @@
 >
 > Host-only · 纯 JS · 无外部依赖 · MIT · 非官方社区项目，与 DeepSeek 无隶属关系。
 
+## English summary
+
+`dsh-loop-guard` is a small host-only plugin for DeepSeek Harness. It watches `llm/stream` and stops a single model generation when its output turns into a repetitive, low-information loop. It uses a sliding-window zlib compression ratio as a cheap proxy for “no new information”, appends a short convergence notice, and ends the stream normally. Tool-call streams are never interrupted.
+
+Status: v0.1.0, tested only on DSH `0.3.0-rc.4`. Experimental, heuristic, fail-open; not an official DeepSeek project. MIT. It was written after one observed loop in a DSH session; this is not evidence that other models or versions behave the same way.
+
 ---
 
 ## 我碰到的问题
